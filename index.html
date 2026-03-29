@@ -1,0 +1,1442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>Promptly | GenAI Consulting for Businesses</title>
+<meta name="description" content="Promptly helps businesses get real results from GenAI — training, insights, custom tools, and strategy. No jargon, no fluff." />
+<meta name="keywords" content="GenAI consulting, AI consulting for business, generative AI training, AI strategy, AI tools for business, ChatGPT consulting" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://www.promptlyconsulting.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Promptly | GenAI Consulting for Businesses" />
+<meta property="og:description" content="We help businesses get real results from GenAI — training, insights, custom tools, and strategy." />
+<meta property="og:url" content="https://www.promptlyconsulting.com/" />
+<meta property="og:site_name" content="Promptly" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Promptly | GenAI Consulting for Businesses" />
+<meta name="twitter:description" content="We help businesses get real results from GenAI." />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Promptly",
+  "url": "https://www.promptlyconsulting.com",
+  "email": "info@promptlyconsulting.com",
+  "description": "Promptly is a GenAI consulting firm that helps businesses use generative AI to improve decision-making, build custom tools, train their teams, and create competitive advantage.",
+  "areaServed": "US",
+  "serviceType": ["GenAI Consulting", "AI Training", "AI Strategy", "Custom AI Solutions"],
+  "sameAs": [
+    "https://www.linkedin.com/company/promptlyconsulting/",
+    "https://www.instagram.com/promptlyconstulting/",
+    "https://www.facebook.com/profile.php?id=61588563722736"
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"What does Promptly do?","acceptedAnswer":{"@type":"Answer","text":"Promptly is a GenAI consulting firm helping businesses get real value from tools like ChatGPT, Claude, and Copilot. We offer training, insights and analytics, custom solutions, and strategic advisory."}},
+    {"@type":"Question","name":"Who is Promptly for?","acceptedAnswer":{"@type":"Answer","text":"Businesses of any size that want to use GenAI effectively. No tech team or prior AI experience needed."}},
+    {"@type":"Question","name":"How do I get started?","acceptedAnswer":{"@type":"Answer","text":"Book a free discovery call at promptlyconsulting.com. No cost, no obligation — just an honest conversation about where GenAI fits for your business."}},
+    {"@type":"Question","name":"Is GenAI safe for my business?","acceptedAnswer":{"@type":"Answer","text":"Yes, when used thoughtfully. Promptly helps you set the right guardrails around data privacy, accuracy, and consistency so your team can use GenAI confidently."}},
+    {"@type":"Question","name":"What is the ROI of GenAI?","acceptedAnswer":{"@type":"Answer","text":"According to IDC, businesses investing in GenAI see an average $3.70 return per $1 spent — a 171% ROI. Teams using GenAI across multiple workflows see up to 24% more productivity."}}
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+
+<style>
+/* ══════════════════════════════════════
+   TOKENS
+══════════════════════════════════════ */
+:root {
+  --navy:      #0a0f1e;
+  --navy-mid:  #0d1528;
+  --navy-lt:   #111e38;
+  --blue-band: #1a3a6e;
+  --purple:    #6c4fe0;
+  --purple-lt: #7f63e8;
+  --white:     #ffffff;
+  --dim:       #c8d4e8;
+  --slate:     #8899bb;
+  --border:    rgba(255,255,255,0.08);
+  --tap:       48px;
+}
+
+*,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+body {
+  background:var(--navy); color:var(--white);
+  font-family:'Plus Jakarta Sans',sans-serif; font-weight:400;
+  line-height:1.65; overflow-x:hidden; -webkit-text-size-adjust:100%;
+}
+
+/* ══════════════════════════════════════
+   NAV
+══════════════════════════════════════ */
+.nav {
+  position:fixed; top:0; left:0; right:0; z-index:900;
+  height:64px; padding:0 48px;
+  display:flex; align-items:center; justify-content:space-between;
+  background:rgba(10,15,30,0.92);
+  backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--border);
+}
+.nav-logo {
+  display:flex; align-items:center; gap:10px;
+  text-decoration:none; color:var(--white);
+  font-weight:700; font-size:1.15rem; min-height:var(--tap);
+}
+.nav-links { display:flex; gap:36px; list-style:none; align-items:center; }
+.nav-links a {
+  color:var(--dim); text-decoration:none; font-weight:500; font-size:0.92rem;
+  min-height:var(--tap); display:flex; align-items:center;
+  transition:color .2s; padding:0 2px;
+}
+.nav-links a:hover, .nav-links a.active { color:var(--white); }
+.nav-toggle {
+  display:none; flex-direction:column; gap:5px;
+  background:none; border:none; cursor:pointer; padding:8px;
+  min-width:var(--tap); min-height:var(--tap);
+  align-items:center; justify-content:center;
+}
+.nav-toggle span {
+  display:block; width:22px; height:2px;
+  background:var(--white); border-radius:2px;
+  transition:transform .3s, opacity .3s;
+}
+.nav-toggle.open span:nth-child(1) { transform:translateY(7px) rotate(45deg); }
+.nav-toggle.open span:nth-child(2) { opacity:0; }
+.nav-toggle.open span:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
+.nav-drawer {
+  display:none; position:fixed; top:64px; left:0; right:0;
+  background:rgba(10,15,30,0.98); backdrop-filter:blur(20px);
+  border-bottom:1px solid var(--border); z-index:850;
+  padding:16px 0; flex-direction:column;
+}
+.nav-drawer.open { display:flex; }
+.nav-drawer a {
+  color:var(--dim); text-decoration:none; font-weight:500; font-size:1rem;
+  padding:14px 24px; min-height:var(--tap); display:flex; align-items:center;
+  transition:color .2s, background .2s; border-bottom:1px solid var(--border);
+}
+.nav-drawer a:last-child { border-bottom:none; }
+.nav-drawer a:hover { color:var(--white); background:rgba(255,255,255,.04); }
+
+/* ══════════════════════════════════════
+   SHARED UTILITIES
+══════════════════════════════════════ */
+.lbl {
+  font-weight:700; font-size:.72rem; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--slate); margin-bottom:14px;
+  display:block;
+}
+.h2 {
+  font-weight:800; font-size:clamp(1.8rem,3.5vw,2.8rem);
+  letter-spacing:-.025em; line-height:1.1; color:var(--white); margin-bottom:16px;
+}
+.sub { font-size:1rem; color:var(--dim); line-height:1.7; }
+
+.btn {
+  display:inline-flex; align-items:center; justify-content:center;
+  background:var(--purple); color:var(--white);
+  padding:13px 32px; border-radius:999px;
+  font-weight:700; font-size:.95rem; text-decoration:none;
+  min-height:var(--tap); border:none; cursor:pointer;
+  font-family:'Plus Jakarta Sans',sans-serif;
+  transition:background .2s, transform .2s;
+}
+.btn:hover { background:var(--purple-lt); transform:translateY(-2px); }
+
+section { padding:80px 48px; }
+
+.reveal { opacity:1; transform:none; transition:opacity .65s ease, transform .65s ease; }
+body.js-ready .reveal { opacity:0; transform:translateY(24px); }
+body.js-ready .reveal.visible { opacity:1; transform:none; }
+
+/* ══════════════════════════════════════
+   HOME — HERO
+══════════════════════════════════════ */
+.hero {
+  padding-top:110px; padding-bottom:0;
+  text-align:center; overflow:hidden; background:var(--navy);
+}
+.hero-icon {
+  margin:0 auto 32px; width:110px; height:110px;
+  display:flex; align-items:center; justify-content:center;
+  opacity:0; animation:fadeDown .7s .1s forwards;
+}
+.hero-icon svg { width:110px; height:110px; }
+.hero-h1 {
+  font-weight:800; font-size:clamp(2.4rem,6.5vw,5.8rem);
+  line-height:1.05; letter-spacing:-.02em;
+  max-width:900px; margin:0 auto 28px; padding:0 16px;
+  opacity:0; animation:fadeDown .75s .25s forwards;
+}
+.hero-sub {
+  font-size:clamp(1rem,1.5vw,1.1rem); color:var(--dim);
+  max-width:640px; margin:0 auto 72px; padding:0 24px; line-height:1.7;
+  opacity:0; animation:fadeDown .75s .4s forwards;
+}
+.bar-wrap { width:100%; height:200px; overflow:hidden; opacity:0; animation:fadeIn 1s .6s forwards; }
+.bar-wrap canvas { width:100%; height:100%; display:block; }
+
+/* promo band */
+.promo {
+  background:var(--blue-band); padding:28px 24px; text-align:center;
+}
+.promo h2 {
+  font-weight:700; font-size:clamp(1rem,2vw,1.35rem);
+  margin-bottom:14px; letter-spacing:-.01em;
+}
+
+/* offerings */
+.offerings { background:var(--navy); }
+.offerings-hdr { text-align:center; margin-bottom:56px; }
+.offerings-hdr .sub { margin:0 auto; max-width:560px; }
+.offerings-grid {
+  display:grid; grid-template-columns:repeat(2,1fr);
+  gap:20px; max-width:1100px; margin:0 auto;
+}
+/* offerings tiles */
+.o-card {
+  background:var(--navy-mid); border:1px solid var(--border);
+  border-radius:12px; padding:28px 26px;
+  transition:border-color .3s, transform .3s, background .3s, box-shadow .3s;
+  cursor:pointer; display:flex; flex-direction:column; gap:12px;
+}
+.o-card:hover { border-color:rgba(108,79,224,.55); background:var(--navy-lt); transform:translateY(-4px); box-shadow:0 12px 40px rgba(108,79,224,.15); }
+.o-card:focus-visible { outline:2px solid var(--purple-lt); outline-offset:3px; }
+.o-card-top { display:flex; align-items:center; gap:16px; }
+.o-icon {
+  width:46px; height:46px; flex-shrink:0; background:rgba(108,79,224,.12);
+  border-radius:10px; display:flex; align-items:center; justify-content:center;
+  transition:background .3s;
+}
+.o-card:hover .o-icon { background:rgba(108,79,224,.28); }
+.o-icon svg { width:24px; height:24px; }
+.o-title { font-weight:700; font-size:1.05rem; letter-spacing:-.015em; line-height:1.3; }
+.o-tag { font-size:.8rem; font-weight:600; color:var(--slate); }
+.o-preview {
+  font-size:.85rem; color:var(--dim); line-height:1.6;
+  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+}
+.o-tile-cta {
+  display:flex; align-items:center; gap:6px; margin-top:4px;
+  font-size:.8rem; font-weight:600; color:var(--purple-lt);
+  transition:gap .2s;
+}
+.o-card:hover .o-tile-cta { gap:10px; }
+.o-tile-cta svg { width:13px; height:13px; transition:transform .2s; }
+.o-card:hover .o-tile-cta svg { transform:translateX(3px); }
+
+/* offering modal */
+.o-modal-backdrop {
+  position:fixed; inset:0; z-index:1000;
+  background:rgba(5,8,18,.75); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px);
+  display:flex; align-items:center; justify-content:center; padding:24px;
+  opacity:0; pointer-events:none; transition:opacity .25s;
+}
+.o-modal-backdrop.open { opacity:1; pointer-events:all; }
+.o-modal {
+  background:var(--navy-mid); border:1px solid rgba(108,79,224,.4);
+  border-radius:16px; padding:44px 40px; max-width:560px; width:100%;
+  max-height:85vh; overflow-y:auto;
+  transform:translateY(20px) scale(.97); transition:transform .25s;
+  position:relative;
+}
+.o-modal-backdrop.open .o-modal { transform:translateY(0) scale(1); }
+.o-modal-icon {
+  width:56px; height:56px; background:rgba(108,79,224,.15);
+  border-radius:12px; display:flex; align-items:center; justify-content:center;
+  margin-bottom:20px;
+}
+.o-modal-icon svg { width:28px; height:28px; }
+.o-modal-title { font-weight:800; font-size:1.5rem; letter-spacing:-.025em; margin-bottom:6px; }
+.o-modal-tag { font-size:.85rem; font-weight:600; color:var(--slate); margin-bottom:18px; }
+.o-modal-desc { font-size:.95rem; color:var(--dim); line-height:1.8; margin-bottom:24px; }
+.o-modal-bullets { list-style:none; display:flex; flex-direction:column; gap:11px; margin-bottom:32px; }
+.o-modal-bullets li { font-size:.9rem; color:var(--dim); padding-left:22px; position:relative; line-height:1.55; }
+.o-modal-bullets li::before { content:'→'; position:absolute; left:0; color:var(--purple-lt); font-size:.82rem; }
+.o-modal-close {
+  position:absolute; top:16px; right:16px;
+  width:36px; height:36px; border-radius:8px; border:1px solid var(--border);
+  background:transparent; color:var(--slate); cursor:pointer;
+  display:flex; align-items:center; justify-content:center;
+  transition:background .2s, color .2s, border-color .2s;
+}
+.o-modal-close:hover { background:rgba(255,255,255,.07); color:var(--white); border-color:rgba(255,255,255,.2); }
+.o-modal-close svg { width:14px; height:14px; }
+.o-modal-footer { border-top:1px solid var(--border); padding-top:24px; }
+
+/* numbers */
+.numbers { background:var(--navy-mid); border-top:1px solid var(--border); border-bottom:1px solid var(--border); }
+.numbers-hdr { text-align:center; margin-bottom:56px; }
+.numbers-hdr .sub { margin:0 auto; max-width:520px; }
+.numbers-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; max-width:1000px; margin:0 auto; }
+.n-card { background:var(--navy); border:1px solid var(--border); border-radius:12px; padding:32px 28px; text-align:center; transition:border-color .3s; }
+.n-card:hover { border-color:rgba(108,79,224,.35); }
+.n-stat { font-weight:800; font-size:2.8rem; letter-spacing:-.03em; line-height:1; margin-bottom:10px; }
+.n-desc { font-size:.88rem; color:var(--dim); line-height:1.6; margin-bottom:10px; }
+.n-src { font-size:.72rem; color:var(--slate); }
+
+/* mission */
+.mission { background:var(--navy); text-align:center; }
+.mission-inner { max-width:760px; margin:0 auto; }
+.mission-body { font-size:1.05rem; color:var(--dim); line-height:1.85; margin-bottom:32px; }
+
+/* ══════════════════════════════════════
+   ABOUT
+══════════════════════════════════════ */
+.about-page { background:var(--navy); }
+.page-hero {
+  padding:100px 48px 0; text-align:center; background:var(--navy);
+}
+.page-bar { width:100%; height:130px; overflow:hidden; margin-top:48px; }
+.page-bar canvas { width:100%; height:100%; display:block; }
+.page-h1 {
+  font-weight:800; font-size:clamp(2.4rem,5vw,4.2rem);
+  line-height:1.05; letter-spacing:-.025em;
+  max-width:820px; margin:0 auto 20px; padding:0 16px;
+  opacity:0; animation:fadeDown .7s .15s forwards;
+}
+.page-sub-hero {
+  font-size:clamp(1rem,1.5vw,1.1rem); color:var(--dim);
+  max-width:580px; margin:0 auto; padding:0 24px; line-height:1.75;
+  opacity:0; animation:fadeDown .7s .3s forwards;
+}
+.page-lbl {
+  font-weight:700; font-size:.72rem; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--slate); margin-bottom:14px;
+  opacity:0; animation:fadeDown .6s .05s forwards;
+}
+
+/* origin */
+.origin { background:var(--navy-mid); border-top:1px solid var(--border); border-bottom:1px solid var(--border); }
+.origin-inner {
+  display:grid; grid-template-columns:1fr 1fr; gap:80px;
+  align-items:center; max-width:1100px; margin:0 auto;
+}
+.origin-body { font-size:1rem; color:var(--dim); line-height:1.85; display:flex; flex-direction:column; gap:20px; }
+.origin-body strong { color:var(--white); font-weight:600; }
+.callouts { display:flex; flex-direction:column; gap:16px; }
+.callout {
+  background:var(--navy); border:1px solid var(--border);
+  border-left:3px solid var(--purple); border-radius:8px; padding:22px 26px;
+  transition:border-left-color .3s, border-color .3s;
+}
+.callout:hover { border-color:rgba(108,79,224,.4); border-left-color:var(--purple-lt); }
+.callout-lbl { font-size:.7rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--purple-lt); margin-bottom:7px; }
+.callout-txt { font-size:.9rem; color:var(--dim); line-height:1.65; }
+
+/* values */
+.values { background:var(--navy); }
+.values-hdr { text-align:center; margin-bottom:56px; }
+.values-hdr .h2 { max-width:560px; margin:0 auto 12px; }
+.values-hdr .sub { max-width:460px; margin:0 auto; }
+.values-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; max-width:1100px; margin:0 auto; }
+.v-card {
+  background:var(--navy-mid); border:1px solid var(--border);
+  border-radius:12px; padding:34px 30px;
+  transition:border-color .3s, transform .3s;
+}
+.v-card:hover { border-color:rgba(108,79,224,.4); transform:translateY(-4px); }
+.v-icon {
+  width:46px; height:46px; background:rgba(108,79,224,.12);
+  border-radius:10px; display:flex; align-items:center; justify-content:center;
+  margin-bottom:18px; transition:background .3s;
+}
+.v-card:hover .v-icon { background:rgba(108,79,224,.22); }
+.v-icon svg { width:22px; height:22px; }
+.v-title { font-weight:700; font-size:1rem; letter-spacing:-.01em; margin-bottom:9px; }
+.v-desc { font-size:.88rem; color:var(--dim); line-height:1.7; }
+
+/* promise */
+.promise {
+  background:var(--blue-band);
+  border-top:1px solid rgba(255,255,255,.06); border-bottom:1px solid rgba(255,255,255,.06);
+  text-align:center; padding:80px 48px;
+}
+.promise-inner { max-width:720px; margin:0 auto; }
+.promise-h { font-weight:800; font-size:clamp(1.8rem,3vw,2.5rem); letter-spacing:-.025em; line-height:1.15; margin-bottom:20px; }
+.promise-body { font-size:1.05rem; color:var(--dim); line-height:1.8; margin-bottom:32px; }
+
+/* why */
+.why { background:var(--navy); }
+.why-inner { display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:start; max-width:1100px; margin:0 auto; }
+.why-body { display:flex; flex-direction:column; gap:22px; }
+.why-body p { font-size:1rem; color:var(--dim); line-height:1.85; }
+.why-body strong { color:var(--white); font-weight:600; }
+.stats { display:flex; flex-direction:column; gap:12px; }
+.stat-row {
+  background:var(--navy-mid); border:1px solid var(--border);
+  padding:22px 26px; border-radius:10px;
+  display:flex; align-items:center; gap:22px; transition:border-color .3s;
+}
+.stat-row:hover { border-color:rgba(108,79,224,.35); }
+.stat-num { font-weight:800; font-size:2rem; letter-spacing:-.03em; line-height:1; white-space:nowrap; min-width:78px; }
+.stat-txt { font-size:.86rem; color:var(--dim); line-height:1.6; }
+.stat-src { font-size:.7rem; color:var(--slate); margin-top:3px; }
+
+/* ══════════════════════════════════════
+   INTEL
+══════════════════════════════════════ */
+.intel-page { background:var(--navy); }
+.intel-hero {
+  padding:100px 48px 60px; background:var(--navy);
+  border-bottom:1px solid var(--border);
+}
+.intel-hero-inner {
+  max-width:1100px; margin:0 auto;
+  display:flex; align-items:flex-end; justify-content:space-between; gap:40px; flex-wrap:wrap;
+}
+.intel-h1 {
+  font-weight:800; font-size:clamp(2.4rem,5vw,3.8rem);
+  line-height:1.05; letter-spacing:-.025em;
+  opacity:0; animation:fadeDown .7s .15s forwards;
+}
+.intel-tagline {
+  font-size:1rem; color:var(--dim); max-width:360px; line-height:1.7; align-self:flex-end;
+  opacity:0; animation:fadeDown .7s .3s forwards;
+}
+
+.posts-wrap { max-width:1100px; margin:0 auto; padding:60px 48px 90px; }
+.posts-lbl {
+  font-size:.72rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--slate); margin-bottom:28px;
+  display:flex; align-items:center; gap:10px;
+}
+.posts-lbl::after { content:''; flex:1; height:1px; background:var(--border); }
+.posts-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+.p-tag {
+  display:inline-flex; align-items:center; font-size:.7rem; font-weight:700;
+  letter-spacing:.1em; text-transform:uppercase; padding:3px 10px;
+  border-radius:4px; border:1px solid;
+}
+.p-tag.tips    { color:#5bb8a0; border-color:rgba(91,184,160,.4); }
+.p-tag.tools   { color:#7f63e8; border-color:rgba(127,99,232,.4); }
+.p-tag.trends  { color:#e8a263; border-color:rgba(232,162,99,.4); }
+.p-date { font-size:.75rem; color:var(--slate); }
+.post-card {
+  background:var(--navy-mid); border:1px solid var(--border); border-radius:12px;
+  padding:34px 30px; text-decoration:none; color:inherit;
+  display:flex; flex-direction:column; gap:13px;
+  transition:border-color .3s, transform .3s, background .3s;
+}
+.post-card:hover { border-color:rgba(108,79,224,.4); background:var(--navy-lt); transform:translateY(-3px); }
+.post-meta { display:flex; align-items:center; gap:10px; }
+.post-title { font-weight:700; font-size:1.1rem; letter-spacing:-.015em; line-height:1.35; transition:color .2s; }
+.post-card:hover .post-title { color:var(--purple-lt); }
+.post-exc { font-size:.88rem; color:var(--dim); line-height:1.7; flex:1; }
+.post-more { display:inline-flex; align-items:center; gap:6px; font-size:.8rem; font-weight:600; color:var(--purple-lt); transition:gap .2s; }
+.post-card:hover .post-more { gap:10px; }
+
+/* newsletter */
+.newsletter { background:var(--navy-mid); border-top:1px solid var(--border); border-bottom:1px solid var(--border); padding:68px 48px; text-align:center; }
+.newsletter-inner { max-width:520px; margin:0 auto; }
+.newsletter-h { font-weight:800; font-size:clamp(1.6rem,2.5vw,2.1rem); letter-spacing:-.025em; margin-bottom:12px; }
+.newsletter-sub { font-size:.95rem; color:var(--dim); line-height:1.7; margin-bottom:28px; }
+.nl-form { display:flex; gap:10px; max-width:400px; margin:0 auto; }
+.nl-input {
+  flex:1; background:var(--navy); border:1px solid var(--border);
+  border-radius:8px; color:var(--white); padding:13px 16px;
+  font-family:'Plus Jakarta Sans',sans-serif; font-size:1rem; outline:none;
+  transition:border-color .2s; min-height:var(--tap);
+}
+.nl-input::placeholder { color:var(--slate); }
+.nl-input:focus { border-color:var(--purple); }
+.nl-note { font-size:.75rem; color:var(--slate); margin-top:10px; }
+
+/* ══════════════════════════════════════
+   FAQ
+══════════════════════════════════════ */
+.faq-page { background:var(--navy); }
+.faq-body { max-width:860px; margin:0 auto; padding:80px 48px 100px; }
+.faq-cat { margin-bottom:60px; }
+.faq-cat-lbl {
+  display:flex; align-items:center; gap:12px;
+  font-weight:700; font-size:.72rem; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--slate); margin-bottom:22px;
+}
+.faq-cat-lbl::after { content:''; flex:1; height:1px; background:var(--border); }
+.faq-item { border-bottom:1px solid var(--border); }
+.faq-item:first-of-type { border-top:1px solid var(--border); }
+.faq-q {
+  width:100%; background:none; border:none; cursor:pointer;
+  padding:20px 0; display:flex; align-items:center; justify-content:space-between;
+  gap:20px; text-align:left; min-height:var(--tap);
+}
+.faq-qt { font-weight:600; font-size:1rem; color:var(--white); line-height:1.4; transition:color .2s; }
+.faq-q:hover .faq-qt, .faq-item.open .faq-qt { color:var(--purple-lt); }
+.faq-ic {
+  width:28px; height:28px; border:1px solid var(--border); border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  flex-shrink:0; transition:border-color .2s, transform .3s, background .2s; color:var(--slate);
+}
+.faq-item.open .faq-ic { border-color:var(--purple); background:rgba(108,79,224,.12); color:var(--purple-lt); transform:rotate(45deg); }
+.faq-ic svg { width:12px; height:12px; }
+.faq-ans { overflow:hidden; max-height:0; transition:max-height .35s cubic-bezier(.4,0,.2,1); }
+.faq-item.open .faq-ans { max-height:400px; }
+.faq-ans-inner { padding:0 0 22px; font-size:.95rem; color:var(--dim); line-height:1.8; }
+.faq-ans-inner strong { color:var(--white); font-weight:600; }
+.faq-ans-inner a { color:var(--purple-lt); text-decoration:underline; text-underline-offset:3px; }
+
+/* ══════════════════════════════════════
+   CONTACT
+══════════════════════════════════════ */
+.contact-page { background:var(--navy); }
+.contact-wrap {
+  max-width:1100px; margin:0 auto; padding:110px 48px 90px;
+  display:grid; grid-template-columns:1fr 1.4fr; gap:72px; align-items:start;
+}
+.contact-left { position:sticky; top:88px; }
+.contact-h1 {
+  font-weight:800; font-size:clamp(2.2rem,4vw,3.4rem);
+  line-height:1.05; letter-spacing:-.025em; margin-bottom:18px;
+  opacity:0; animation:fadeDown .7s .15s forwards;
+}
+.contact-sub-txt {
+  font-size:1rem; color:var(--dim); line-height:1.75; margin-bottom:36px;
+  opacity:0; animation:fadeDown .7s .3s forwards;
+}
+.c-methods { display:flex; flex-direction:column; gap:14px; opacity:0; animation:fadeDown .7s .4s forwards; }
+.c-method {
+  display:flex; align-items:center; gap:14px; padding:15px 18px;
+  background:var(--navy-mid); border:1px solid var(--border); border-radius:10px;
+  text-decoration:none; color:inherit; min-height:var(--tap);
+  transition:border-color .2s, background .2s;
+}
+.c-method:hover { border-color:rgba(108,79,224,.4); background:var(--navy-lt); }
+.c-method-icon {
+  width:34px; height:34px; background:rgba(108,79,224,.12);
+  border-radius:8px; display:flex; align-items:center; justify-content:center; flex-shrink:0;
+  transition:background .2s;
+}
+.c-method:hover .c-method-icon { background:rgba(108,79,224,.22); }
+.c-method-icon svg { width:17px; height:17px; }
+.c-method-lbl { font-size:.7rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--slate); margin-bottom:2px; }
+.c-method-val { font-size:.9rem; font-weight:500; color:var(--dim); }
+.what-next { margin-top:44px; opacity:0; animation:fadeDown .7s .5s forwards; }
+.what-next-lbl {
+  font-size:.72rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--slate); margin-bottom:18px;
+  display:flex; align-items:center; gap:10px;
+}
+.what-next-lbl::after { content:''; flex:1; height:1px; background:var(--border); }
+.steps { display:flex; flex-direction:column; }
+.step { display:flex; gap:15px; padding:15px 0; border-bottom:1px solid var(--border); align-items:flex-start; }
+.step:last-child { border-bottom:none; }
+.step-n {
+  width:26px; height:26px; border:1px solid rgba(108,79,224,.4); border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  font-size:.7rem; font-weight:700; color:var(--purple-lt); flex-shrink:0; margin-top:2px;
+}
+.step-txt { font-size:.87rem; color:var(--dim); line-height:1.6; }
+.step-txt strong { color:var(--white); font-weight:600; display:block; margin-bottom:2px; }
+.form-card {
+  background:var(--navy-mid); border:1px solid var(--border);
+  border-radius:14px; padding:44px 40px;
+  opacity:0; animation:fadeDown .7s .25s forwards;
+}
+.form-card-title { font-weight:700; font-size:1.05rem; letter-spacing:-.01em; margin-bottom:26px; }
+.cf { display:flex; flex-direction:column; gap:15px; }
+.form-row { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+.f-field { display:flex; flex-direction:column; gap:6px; }
+.f-lbl { font-size:.76rem; font-weight:600; color:var(--slate); }
+.f-lbl span { color:var(--purple-lt); margin-left:2px; }
+.f-input, .f-select, .f-textarea {
+  background:var(--navy); border:1px solid var(--border); border-radius:8px;
+  color:var(--white); padding:12px 15px;
+  font-family:'Plus Jakarta Sans',sans-serif; font-size:1rem; outline:none;
+  transition:border-color .2s; width:100%; min-height:var(--tap);
+  appearance:none; -webkit-appearance:none;
+}
+.f-input::placeholder, .f-textarea::placeholder { color:var(--slate); }
+.f-input:focus, .f-select:focus, .f-textarea:focus { border-color:var(--purple); }
+.f-select {
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2 4l4 4 4-4' stroke='%238899bb' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat; background-position:right 13px center;
+  padding-right:34px; cursor:pointer;
+}
+.f-select option { background:var(--navy-mid); color:var(--white); }
+.f-textarea { resize:vertical; min-height:110px; }
+.f-submit {
+  background:var(--purple); color:var(--white); border:none; border-radius:999px;
+  padding:14px 38px; font-family:'Plus Jakarta Sans',sans-serif;
+  font-weight:700; font-size:1rem; cursor:pointer;
+  min-height:var(--tap); align-self:flex-start; margin-top:4px;
+  transition:background .2s, transform .2s;
+}
+.f-submit:hover { background:var(--purple-lt); transform:translateY(-2px); }
+.f-note { font-size:.78rem; color:var(--slate); line-height:1.6; }
+
+/* ══════════════════════════════════════
+   CTA BANDS (shared)
+══════════════════════════════════════ */
+.cta-band { background:var(--navy-mid); border-top:1px solid var(--border); padding:80px 48px; text-align:center; }
+.cta-inner { max-width:580px; margin:0 auto; }
+.cta-h { font-weight:800; font-size:clamp(1.8rem,3vw,2.6rem); letter-spacing:-.025em; line-height:1.15; margin-bottom:14px; }
+.cta-sub { font-size:1rem; color:var(--dim); line-height:1.7; margin-bottom:32px; }
+
+/* ══════════════════════════════════════
+   FOOTER
+══════════════════════════════════════ */
+footer {
+  background:var(--navy); border-top:1px solid var(--border); padding:48px;
+  display:flex; flex-direction:column; align-items:center; gap:20px;
+}
+.foot-logo { font-weight:800; font-size:1.2rem; display:flex; align-items:center; gap:10px; color:var(--white); }
+.foot-tag { font-size:.82rem; color:var(--slate); text-align:center; }
+.foot-nav { display:flex; gap:28px; list-style:none; flex-wrap:wrap; justify-content:center; }
+.foot-nav a { color:var(--dim); text-decoration:none; font-size:.87rem; min-height:var(--tap); display:flex; align-items:center; transition:color .2s; }
+.foot-nav a:hover { color:var(--white); }
+.foot-socials { display:flex; gap:14px; }
+.foot-social {
+  width:44px; height:44px; border:1px solid var(--border); border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  color:var(--slate); text-decoration:none; font-size:.8rem; font-weight:600;
+  transition:border-color .2s, color .2s;
+}
+.foot-social:hover { border-color:var(--purple); color:var(--purple-lt); }
+.foot-copy { font-size:.78rem; color:var(--slate); }
+
+/* ══════════════════════════════════════
+   PAGE SECTION WRAPPERS
+   (hide/show for SPA behaviour)
+══════════════════════════════════════ */
+.page { display:none; }
+.page.active { display:block; }
+
+/* ══════════════════════════════════════
+   ANIMATIONS
+══════════════════════════════════════ */
+@keyframes fadeDown { from { opacity:0; transform:translateY(-16px); } to { opacity:1; transform:translateY(0); } }
+@keyframes fadeIn   { from { opacity:0; } to { opacity:1; } }
+
+/* ══════════════════════════════════════
+   MOBILE
+══════════════════════════════════════ */
+@media (max-width:768px) {
+  .nav { padding:0 20px; }
+  .nav-links { display:none; }
+  .nav-toggle { display:flex; }
+
+  section { padding:60px 20px; }
+  .page-hero, .intel-hero { padding:96px 20px 48px; }
+  .contact-wrap { padding:96px 20px 72px; }
+
+  .hero { padding-top:96px; }
+  .hero-icon { width:80px; height:80px; }
+  .hero-icon svg { width:80px; height:80px; }
+  .bar-wrap { height:140px; }
+  .page-bar { height:100px; }
+
+  .offerings-grid, .values-grid { grid-template-columns:1fr; gap:16px; }
+  .numbers-grid { grid-template-columns:1fr; gap:16px; }
+  .posts-grid { grid-template-columns:1fr; }
+  .origin-inner, .why-inner { grid-template-columns:1fr; gap:40px; }
+  .contact-wrap { grid-template-columns:1fr; gap:40px; }
+  .contact-left { position:static; }
+  .form-card { padding:30px 22px; }
+  .form-row { grid-template-columns:1fr; }
+  .faq-body { padding:60px 20px 72px; }
+  .posts-wrap { padding:48px 20px 72px; }
+  .promise, .cta-band { padding:60px 20px; }
+  .nl-form { flex-direction:column; }
+  footer { padding:40px 20px; }
+  .intel-h1 { font-size:2.4rem; }
+  .intel-tagline { display:none; }
+}
+@media (min-width:769px) and (max-width:1024px) {
+  .nav { padding:0 32px; }
+  section { padding:72px 32px; }
+  .offerings-grid { gap:16px; }
+  .posts-grid { grid-template-columns:repeat(2,1fr); }
+  .values-grid { grid-template-columns:repeat(2,1fr); }
+  .contact-wrap { padding:100px 32px 72px; gap:48px; }
+  .posts-wrap { padding:56px 32px 80px; }
+  .faq-body { padding:72px 32px 80px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after { animation-duration:.01ms !important; transition-duration:.01ms !important; }
+  .reveal { opacity:1; transform:none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ══ SHARED LOGO SVG (reused via JS) ══ -->
+<template id="logo-svg">
+  <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <circle cx="60" cy="60" r="45" fill="none" stroke="#FFF" stroke-width="5"/>
+    <line x1="44" y1="44" x2="44" y2="80" stroke="#FFF" stroke-width="4" stroke-linecap="round"/>
+    <line x1="44" y1="44" x2="72" y2="44" stroke="#FFF" stroke-width="4" stroke-linecap="round"/>
+    <path d="M72 44 Q84 44 84 56 Q84 68 72 68 L44 68" stroke="#FFF" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <circle cx="44" cy="44" r="4.5" fill="#FFF"/>
+    <circle cx="44" cy="68" r="4.5" fill="#FFF"/>
+    <circle cx="44" cy="80" r="4.5" fill="#FFF"/>
+    <circle cx="72" cy="44" r="4.5" fill="#FFF"/>
+    <circle cx="84" cy="56" r="4.5" fill="#FFF"/>
+    <circle cx="72" cy="68" r="4.5" fill="#FFF"/>
+  </svg>
+</template>
+
+<!-- ══ NAV ══ -->
+<nav class="nav" aria-label="Main navigation">
+  <a href="#home" class="nav-logo" data-page="home" aria-label="Promptly home">
+    <svg viewBox="0 0 120 120" width="36" height="36" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <circle cx="60" cy="60" r="52" fill="none" stroke="#FFF" stroke-width="4"/>
+      <line x1="44" y1="44" x2="44" y2="80" stroke="#FFF" stroke-width="4" stroke-linecap="round"/>
+      <line x1="44" y1="44" x2="72" y2="44" stroke="#FFF" stroke-width="4" stroke-linecap="round"/>
+      <path d="M72 44 Q84 44 84 56 Q84 68 72 68 L44 68" stroke="#FFF" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <circle cx="44" cy="44" r="4.5" fill="#FFF"/>
+      <circle cx="44" cy="68" r="4.5" fill="#FFF"/>
+      <circle cx="44" cy="80" r="4.5" fill="#FFF"/>
+      <circle cx="72" cy="44" r="4.5" fill="#FFF"/>
+      <circle cx="84" cy="56" r="4.5" fill="#FFF"/>
+      <circle cx="72" cy="68" r="4.5" fill="#FFF"/>
+    </svg>
+    Promptly
+  </a>
+  <ul class="nav-links" role="list">
+    <li><a href="#home"    data-page="home"    class="active">Home</a></li>
+    <li><a href="#about"   data-page="about">About</a></li>
+    <li><a href="#intel"   data-page="intel">Intel</a></li>
+    <li><a href="#faq"     data-page="faq">FAQ</a></li>
+    <li><a href="#contact" data-page="contact">Contact</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-drawer">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<nav class="nav-drawer" id="nav-drawer" aria-label="Mobile navigation">
+  <a href="#home"    data-page="home">Home</a>
+  <a href="#about"   data-page="about">About</a>
+  <a href="#intel"   data-page="intel">Intel</a>
+  <a href="#faq"     data-page="faq">FAQ</a>
+  <a href="#contact" data-page="contact">Contact</a>
+</nav>
+
+<!-- ══════════════════════════════════════
+     PAGE: HOME
+══════════════════════════════════════ -->
+<div id="page-home" class="page active">
+
+  <header class="hero" role="banner">
+    <div class="hero-icon" aria-hidden="true">
+      <svg viewBox="0 0 120 120" width="110" height="110" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="60" cy="60" r="52" fill="none" stroke="#FFF" stroke-width="4"/>
+        <line x1="44" y1="44" x2="44" y2="80" stroke="#FFF" stroke-width="4" stroke-linecap="round"/>
+        <line x1="44" y1="44" x2="72" y2="44" stroke="#FFF" stroke-width="4" stroke-linecap="round"/>
+        <path d="M72 44 Q84 44 84 56 Q84 68 72 68 L44 68" stroke="#FFF" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <circle cx="44" cy="44" r="4.5" fill="#FFF"/>
+        <circle cx="44" cy="68" r="4.5" fill="#FFF"/>
+        <circle cx="44" cy="80" r="4.5" fill="#FFF"/>
+        <circle cx="72" cy="44" r="4.5" fill="#FFF"/>
+        <circle cx="84" cy="56" r="4.5" fill="#FFF"/>
+        <circle cx="72" cy="68" r="4.5" fill="#FFF"/>
+      </svg>
+    </div>
+    <h1 class="hero-h1">GenAI Doesn't Have<br>to Be Complicated</h1>
+    <p class="hero-sub">We help businesses use GenAI to find better insights, build smarter tools, and get more out of their team. No jargon, no fluff, just real results.</p>
+    <div class="bar-wrap" aria-hidden="true"><canvas id="barChart"></canvas></div>
+  </header>
+
+  <div class="promo">
+    <h2>Free Discovery Call for New Clients</h2>
+    <a href="#contact" data-page="contact" class="btn">Book Yours Today!</a>
+  </div>
+
+  <section class="offerings" id="offerings" aria-labelledby="off-title">
+    <div class="offerings-hdr reveal">
+      <span class="lbl">Promptly Offerings</span>
+      <h2 class="h2" id="off-title">Everything you need to put GenAI to work for your business.</h2>
+      <p class="sub">Four ways we help. One team. Whether you need to get your people up to speed, make smarter decisions, or build something new, we meet you where you are.</p>
+    </div>
+    <div class="offerings-grid">
+      <!-- Tile 1 -->
+      <article class="o-card reveal" role="button" tabindex="0" aria-haspopup="dialog" data-modal="modal-training">
+        <div class="o-card-top">
+          <div class="o-icon" aria-hidden="true">
+            <svg viewBox="0 0 26 26" fill="none"><path d="M13 4L2 9.5L13 15L24 9.5L13 4Z" stroke="#7f63e8" stroke-width="1.6" stroke-linejoin="round"/><path d="M6 12.5V18C6 18 8.5 21 13 21C17.5 21 20 18 20 18V12.5" stroke="#7f63e8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><line x1="24" y1="9.5" x2="24" y2="15.5" stroke="#7f63e8" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <div>
+            <h3 class="o-title">GenAI Education &amp; Training</h3>
+            <p class="o-tag">Build Skills That Actually Stick</p>
+          </div>
+        </div>
+        <p class="o-preview">Your team walks away knowing exactly which GenAI tools to use and how to use them for their specific jobs.</p>
+        <span class="o-tile-cta">Learn more <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </article>
+
+      <!-- Tile 2 -->
+      <article class="o-card reveal" role="button" tabindex="0" aria-haspopup="dialog" data-modal="modal-insights">
+        <div class="o-card-top">
+          <div class="o-icon" aria-hidden="true">
+            <svg viewBox="0 0 26 26" fill="none"><path d="M3 20L7 14L11 17L15 10L19 13" stroke="#7f63e8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="19.5" cy="8.5" r="3.5" stroke="#7f63e8" stroke-width="1.6"/><line x1="22" y1="11" x2="24" y2="13" stroke="#7f63e8" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <div>
+            <h3 class="o-title">GenAI Insights &amp; Analytics</h3>
+            <p class="o-tag">Know What's Actually Going On</p>
+          </div>
+        </div>
+        <p class="o-preview">Clear answers to the questions that keep you up at night — customers, competitors, and market trends.</p>
+        <span class="o-tile-cta">Learn more <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </article>
+
+      <!-- Tile 3 -->
+      <article class="o-card reveal" role="button" tabindex="0" aria-haspopup="dialog" data-modal="modal-solutions">
+        <div class="o-card-top">
+          <div class="o-icon" aria-hidden="true">
+            <svg viewBox="0 0 26 26" fill="none"><path d="M15.5 4.5C13.5 4.5 12 6 12 8C12 8.6 12.2 9.1 12.4 9.6L4.5 17.5C3.9 18.1 3.9 19.1 4.5 19.7L6.3 21.5C6.9 22.1 7.9 22.1 8.5 21.5L16.4 13.6C16.9 13.8 17.4 14 18 14C20 14 21.5 12.5 21.5 10.5C21.5 10 21.4 9.5 21.2 9.1L18.8 11.5L16.5 11L16 8.7L18.4 6.3C17.9 5.2 16.8 4.5 15.5 4.5Z" stroke="#7f63e8" stroke-width="1.5" stroke-linejoin="round"/><circle cx="20.5" cy="5.5" r="1" fill="#7f63e8"/></svg>
+          </div>
+          <div>
+            <h3 class="o-title">Custom GenAI Solutions</h3>
+            <p class="o-tag">Tools Built for How You Work</p>
+          </div>
+        </div>
+        <p class="o-preview">A GenAI-powered tool, report, or workflow built specifically for your business — saving your team real time.</p>
+        <span class="o-tile-cta">Learn more <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </article>
+
+      <!-- Tile 4 -->
+      <article class="o-card reveal" role="button" tabindex="0" aria-haspopup="dialog" data-modal="modal-strategy">
+        <div class="o-card-top">
+          <div class="o-icon" aria-hidden="true">
+            <svg viewBox="0 0 26 26" fill="none"><circle cx="13" cy="13" r="10" stroke="#7f63e8" stroke-width="1.6"/><path d="M16.5 9.5L14 14L9.5 16.5L12 12L16.5 9.5Z" stroke="#7f63e8" stroke-width="1.5" stroke-linejoin="round"/><circle cx="13" cy="13" r="1.5" fill="#7f63e8"/></svg>
+          </div>
+          <div>
+            <h3 class="o-title">GenAI Strategy &amp; Advisory</h3>
+            <p class="o-tag">A Clear Plan, Not More Confusion</p>
+          </div>
+        </div>
+        <p class="o-preview">A simple, honest roadmap for how GenAI fits into your business. No buzzwords, no 80-page decks.</p>
+        <span class="o-tile-cta">Learn more <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </article>
+    </div>
+  </section>
+
+  <section class="numbers" aria-labelledby="num-title">
+    <div class="numbers-hdr reveal">
+      <span class="lbl">By the Numbers</span>
+      <h2 class="h2" id="num-title">The businesses that start now will pull ahead.</h2>
+      <p class="sub">GenAI adoption is accelerating fast. The gap between businesses that figure it out early and those who wait is already growing.</p>
+    </div>
+    <div class="numbers-grid">
+      <div class="n-card reveal"><p class="n-stat">58%</p><p class="n-desc">GenAI adoption jumped from 23% in 2023 to 58% in 2025 — a 150% increase across businesses of every size.</p><p class="n-src"><cite>U.S. Chamber of Commerce</cite></p></div>
+      <div class="n-card reveal"><p class="n-stat">3.7×</p><p class="n-desc">For every $1 invested in GenAI, businesses are getting back $3.70 on average. A 171% return.</p><p class="n-src"><cite>IDC Global Survey</cite></p></div>
+      <div class="n-card reveal"><p class="n-stat">+24%</p><p class="n-desc">Teams that put GenAI to work across multiple parts of their business see nearly a quarter more productivity.</p><p class="n-src"><cite>IBM Institute for Business Value</cite></p></div>
+    </div>
+  </section>
+
+  <section class="mission reveal" aria-labelledby="mission-title">
+    <div class="mission-inner">
+      <span class="lbl" style="text-align:center;">Our Mission</span>
+      <h2 class="h2" id="mission-title" style="text-align:center; max-width:600px; margin:0 auto 20px;">GenAI is the great equalizer.</h2>
+      <p class="mission-body">It's giving businesses the ability to do things that used to require big teams and big budgets. Our mission is to make sure growing and independent businesses don't get left behind. We're here to help ambitious teams understand GenAI, use it with confidence, and turn it into a real advantage before their competitors do.</p>
+      <a href="#about" data-page="about" class="btn">Learn More About Us</a>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" style="background:var(--navy-mid); border-top:1px solid var(--border);" aria-labelledby="hcontact-title">
+    <div style="max-width:680px; margin:0 auto; text-align:center;">
+      <span class="lbl" style="text-align:center;">Get Started</span>
+      <h2 class="h2 reveal" id="hcontact-title">Let's Figure Out Where to Start</h2>
+      <p class="sub reveal" style="margin:0 auto 36px; max-width:540px;">Tell us what's going on in your business right now. We'll come back with honest thoughts on where GenAI can help. No sales pitch, no obligation. Or email us at <a href="mailto:info@promptlyconsulting.com" style="color:var(--dim); text-decoration:underline;">info@promptlyconsulting.com</a>.</p>
+      <form class="cf reveal" style="text-align:left;" onsubmit="return false;" aria-label="Contact form">
+        <div class="form-row">
+          <label style="display:flex;flex-direction:column;gap:6px;font-size:.82rem;color:var(--slate);">Name * <input class="f-input" type="text" name="name" placeholder="Your name" required autocomplete="name" /></label>
+          <label style="display:flex;flex-direction:column;gap:6px;font-size:.82rem;color:var(--slate);">Email * <input class="f-input" type="email" name="email" placeholder="your@email.com" required autocomplete="email" /></label>
+        </div>
+        <label style="display:flex;flex-direction:column;gap:6px;font-size:.82rem;color:var(--slate);">What's your biggest challenge with AI right now? <textarea class="f-textarea" name="message" placeholder="Tell us what's going on..."></textarea></label>
+        <button class="f-submit" type="submit" style="align-self:center;">Let's Talk</button>
+        <p class="f-note" style="text-align:center;">Free discovery call available for new clients. No cost, no obligation.</p>
+      </form>
+    </div>
+  </section>
+
+</div><!-- /page-home -->
+
+<!-- ══════════════════════════════════════
+     PAGE: ABOUT
+══════════════════════════════════════ -->
+<div id="page-about" class="page">
+
+  <header class="page-hero" role="banner">
+    <p class="page-lbl">About Promptly</p>
+    <h1 class="page-h1">We started because most businesses deserved better.</h1>
+    <p class="page-sub-hero">GenAI was changing everything, and most of the help available was built for enterprise companies with big budgets. We decided to change that.</p>
+    <div class="page-bar" aria-hidden="true"><canvas id="aboutBar"></canvas></div>
+  </header>
+
+  <section class="origin" aria-labelledby="origin-title">
+    <div class="origin-inner">
+      <div class="origin-body reveal">
+        <span class="lbl">Our Story</span>
+        <h2 class="h2" id="origin-title">We saw a gap and decided to close it.</h2>
+        <p>We watched GenAI go from buzzword to genuine business advantage in what felt like overnight. <strong>The businesses using it early were pulling ahead fast.</strong> Better decisions, faster work, sharper competitive edges.</p>
+        <p>But when we talked to business owners, the picture was different. Most had heard of ChatGPT. Some had tried it once or twice. Almost none had figured out how to make it actually useful for their business. And the consulting world wasn't helping — it was making things worse. The big firms were charging enterprise rates, promising transformation, and delivering slide decks that collected dust.</p>
+        <p><strong>So we built Promptly.</strong> A firm focused entirely on helping businesses get real, practical value from GenAI. No inflated retainers, no vague roadmaps, just honest work that gets results.</p>
+      </div>
+      <div class="callouts reveal">
+        <div class="callout"><p class="callout-lbl">The Problem We Saw</p><p class="callout-txt">The big consulting firms were charging enterprise rates and delivering slide decks. Business owners were walking away confused, overcharged, and no closer to actually using GenAI.</p></div>
+        <div class="callout"><p class="callout-lbl">What Was Missing</p><p class="callout-txt">Someone willing to sit down with a business owner and say: here is exactly what GenAI can do for your business, here is where to start, and here is how to make it stick. And then actually do it.</p></div>
+        <div class="callout"><p class="callout-lbl">Why We Started Promptly</p><p class="callout-txt">Because businesses of every size deserve the same advantages that big companies are already getting from GenAI. We're here to close that gap.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="values" aria-labelledby="values-title">
+    <div class="values-hdr reveal">
+      <span class="lbl" style="text-align:center;">How We Work</span>
+      <h2 class="h2" id="values-title">A few things we believe in.</h2>
+      <p class="sub">These aren't slogans. They're the actual reasons clients keep working with us after the first engagement.</p>
+    </div>
+    <div class="values-grid">
+      <div class="v-card reveal"><div class="v-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 11L7 9H3L2 10v4l1 1h2l5 4h3l4-2" stroke="#7f63e8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 11l2-2h4l1 1v4l-1 1h-2l-5 4h-3" stroke="#7f63e8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 11l1.5-1.5L12 11l1.5-1.5L15 11" stroke="#7f63e8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3 class="v-title">Honest before impressive</h3><p class="v-desc">We'd rather tell you GenAI isn't the right fit than oversell a solution that won't stick. You'll always get a straight answer from us.</p></div>
+      <div class="v-card reveal"><div class="v-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M14.5 4C12.5 4 11 5.5 11 7.5c0 .55.15 1.06.4 1.5L3.5 17c-.55.55-.55 1.45 0 2l1.5 1.5c.55.55 1.45.55 2 0l7.95-7.95c.45.25.96.4 1.55.4C18.5 13 20 11.5 20 9.5c0-.55-.12-1.07-.33-1.53l-2.2 2.2-1.77-.53-.53-1.77 2.2-2.2C17.07 5.47 16.55 4 14.5 4Z" stroke="#7f63e8" stroke-width="1.5" stroke-linejoin="round"/></svg></div><h3 class="v-title">Practical over theoretical</h3><p class="v-desc">We're not here to teach you how GenAI works at a technical level. Every engagement ends with something you can act on right away.</p></div>
+      <div class="v-card reveal"><div class="v-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25Z" stroke="#7f63e8" stroke-width="1.5" stroke-linejoin="round"/><path d="M20.71 7.04a1 1 0 000-1.41l-2.34-2.34a1 1 0 00-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83Z" stroke="#7f63e8" stroke-width="1.5" stroke-linejoin="round"/></svg></div><h3 class="v-title">Built for your business</h3><p class="v-desc">We don't have a standard package we fit everyone into. We start with your situation and build from there.</p></div>
+      <div class="v-card reveal"><div class="v-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3L4 6v6c0 4.4 3.4 8.5 8 9.5 4.6-1 8-5.1 8-9.5V6l-8-3Z" stroke="#7f63e8" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="#7f63e8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3 class="v-title">We stay in your corner</h3><p class="v-desc">GenAI is moving fast. We don't disappear after a project wraps. Our clients can come back with new questions as things evolve.</p></div>
+      <div class="v-card reveal"><div class="v-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2v10Z" stroke="#7f63e8" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 10h8M8 13h5" stroke="#7f63e8" stroke-width="1.5" stroke-linecap="round"/></svg></div><h3 class="v-title">No jargon, ever</h3><p class="v-desc">If we can't explain something in plain English, we don't understand it well enough yet. Every recommendation will be something you can explain to your own team.</p></div>
+      <div class="v-card reveal"><div class="v-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2L4.5 13.5H11L10 22L20.5 10H14L13 2Z" stroke="#7f63e8" stroke-width="1.5" stroke-linejoin="round"/></svg></div><h3 class="v-title">Speed matters</h3><p class="v-desc">The window to get ahead on GenAI is open now. We move fast, skip the unnecessary steps, and get you to results before the landscape shifts again.</p></div>
+    </div>
+  </section>
+
+  <div class="promise reveal">
+    <div class="promise-inner">
+      <span class="lbl" style="text-align:center; display:block; margin-bottom:14px;">Our Promise</span>
+      <h2 class="promise-h">You'll always know exactly what you're getting from us.</h2>
+      <p class="promise-body">Every engagement starts with a clear conversation about what success looks like. We agree on it upfront, we work toward it together, and we don't call it done until you're actually seeing results. No vague deliverables, no drawn-out timelines, no surprises on scope.</p>
+      <a href="#contact" data-page="home" class="btn">Start That Conversation</a>
+    </div>
+  </div>
+
+  <section class="why" aria-labelledby="why-title">
+    <div class="why-inner">
+      <div class="why-body reveal">
+        <span class="lbl">Why This Matters Now</span>
+        <h2 class="h2" id="why-title">The window to get ahead is open right now.</h2>
+        <p>GenAI adoption is accelerating fast across businesses of every size. That's good news if you move soon. The tools are proven and the ROI is real. But your competitors are starting to figure this out too.</p>
+        <p>The businesses that get serious about GenAI in the next 12 to 18 months will have a head start that's hard to close. <strong>The ones who wait will spend a lot more effort catching up.</strong></p>
+        <p>We started Promptly because we believe this is one of those rare moments where any business, whatever the size, can get a real, lasting edge. The tools are there. You just need someone to help you use them well.</p>
+      </div>
+      <div class="stats reveal">
+        <div class="stat-row"><p class="stat-num">58%</p><div><p class="stat-txt">GenAI adoption jumped from 23% to 58% in just two years, across businesses of every size.</p><p class="stat-src"><cite>U.S. Chamber of Commerce</cite></p></div></div>
+        <div class="stat-row"><p class="stat-num">3.7×</p><div><p class="stat-txt">Average return for every dollar invested in GenAI. A 171% ROI.</p><p class="stat-src"><cite>IDC Global Survey</cite></p></div></div>
+        <div class="stat-row"><p class="stat-num">+24%</p><div><p class="stat-txt">Productivity gains for teams that put GenAI to work across their business.</p><p class="stat-src"><cite>IBM Institute for Business Value</cite></p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-band">
+    <div class="cta-inner reveal">
+      <span class="lbl" style="text-align:center; display:block; margin-bottom:12px;">Get Started</span>
+      <h2 class="cta-h">Ready to see what GenAI can do for your business?</h2>
+      <p class="cta-sub">We'll start with a free discovery call. No pitch deck, no obligation. Or reach us at <a href="mailto:info@promptlyconsulting.com" style="color:var(--dim); text-decoration:underline;">info@promptlyconsulting.com</a>.</p>
+      <a href="#contact" data-page="home" class="btn">Book a Free Discovery Call</a>
+    </div>
+  </div>
+
+</div><!-- /page-about -->
+
+<!-- ══════════════════════════════════════
+     PAGE: INTEL
+══════════════════════════════════════ -->
+<div id="page-intel" class="page">
+
+  <header class="intel-hero" role="banner">
+    <div class="intel-hero-inner">
+      <div>
+        <p class="page-lbl" style="animation:none;opacity:1;">Promptly Intel</p>
+        <h1 class="intel-h1">Practical GenAI<br>for real businesses.</h1>
+      </div>
+      <p class="intel-tagline">No hype, no fluff. Honest takes on what's working, what tools are worth your time, and how to get more out of GenAI.</p>
+    </div>
+  </header>
+
+  <div class="posts-wrap">
+    <p class="posts-lbl">Latest</p>
+    <div class="posts-grid">
+
+      <a href="/posts/5-genai-prompts-every-business-owner-should-know.html" class="post-card">
+        <div class="post-meta"><span class="p-tag tips">Tips &amp; How-Tos</span><span class="p-date">Mar 10, 2026</span></div>
+        <h2 class="post-title">The 5 GenAI Prompts Every Business Owner Should Know</h2>
+        <p class="post-exc">Most people use ChatGPT like a search engine. The businesses getting real results are doing something different. Here are five prompts you can use starting today.</p>
+        <span class="post-more">Read more →</span>
+      </a>
+
+      <a href="/posts/chatgpt-vs-claude-vs-copilot.html" class="post-card">
+        <div class="post-meta"><span class="p-tag tools">Tool Review</span><span class="p-date">Feb 24, 2026</span></div>
+        <h2 class="post-title">ChatGPT vs. Claude vs. Copilot: Which One Is Right for Your Business?</h2>
+        <p class="post-exc">Which one actually fits your workflow, your budget, and the way your team works? We break down the three most popular GenAI tools in plain English.</p>
+        <span class="post-more">Read more →</span>
+      </a>
+
+      <a href="/posts/why-genai-projects-fail.html" class="post-card">
+        <div class="post-meta"><span class="p-tag trends">Trends</span><span class="p-date">Feb 10, 2026</span></div>
+        <h2 class="post-title">Why Most GenAI Projects Fail (And What to Do Instead)</h2>
+        <p class="post-exc">The pattern behind failed AI investments isn't bad technology. It's bad implementation. We've seen the same mistakes come up again and again.</p>
+        <span class="post-more">Read more →</span>
+      </a>
+
+      <a href="/posts/genai-adoption-58-percent.html" class="post-card">
+        <div class="post-meta"><span class="p-tag trends">Trends</span><span class="p-date">Jan 28, 2026</span></div>
+        <h2 class="post-title">GenAI Adoption Hit 58% Among Businesses. Here's What That Actually Means.</h2>
+        <p class="post-exc">The headline sounds impressive, but the story behind the number is more nuanced and more useful than the coverage suggests.</p>
+        <span class="post-more">Read more →</span>
+      </a>
+
+      <a href="/posts/how-to-write-a-prompt.html" class="post-card">
+        <div class="post-meta"><span class="p-tag tips">Tips &amp; How-Tos</span><span class="p-date">Jan 14, 2026</span></div>
+        <h2 class="post-title">How to Write a Prompt That Gets Useful Answers</h2>
+        <p class="post-exc">The quality of what you get from any GenAI tool is almost entirely determined by how you ask. Writing a great prompt is a skill anyone can learn fast.</p>
+        <span class="post-more">Read more →</span>
+      </a>
+
+    </div>
+  </div>
+
+  <div class="newsletter">
+    <div class="newsletter-inner">
+      <span class="lbl" style="text-align:center; display:block;">Stay Sharp</span>
+      <h2 class="newsletter-h">Get new Intel in your inbox.</h2>
+      <p class="newsletter-sub">Practical GenAI insights a couple times a month. No filler, just the stuff worth reading.</p>
+      <form class="nl-form" onsubmit="return false;" aria-label="Newsletter signup">
+        <input class="nl-input" type="email" placeholder="your@email.com" aria-label="Email address" autocomplete="email" />
+        <button class="btn" type="submit" style="border-radius:8px; padding:13px 22px;">Subscribe</button>
+      </form>
+      <p class="nl-note">No spam. Unsubscribe any time.</p>
+    </div>
+  </div>
+
+</div><!-- /page-intel -->
+
+<!-- ══════════════════════════════════════
+     PAGE: FAQ
+══════════════════════════════════════ -->
+<div id="page-faq" class="page">
+
+  <header class="page-hero" role="banner">
+    <p class="page-lbl">FAQ</p>
+    <h1 class="page-h1">Questions we hear a lot.</h1>
+    <p class="page-sub-hero">If something isn't answered here, just reach out. We're easy to talk to.</p>
+    <div class="page-bar" aria-hidden="true"><canvas id="faqBar"></canvas></div>
+  </header>
+
+  <div class="faq-body">
+
+    <div class="faq-cat">
+      <p class="faq-cat-lbl">About Promptly</p>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span class="faq-qt">What does Promptly actually do?</span><span class="faq-ic" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><line x1="6" y1="1" x2="6" y2="11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="1" y1="6" x2="11" y2="6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></button>
+        <div class="faq-ans"><div class="faq-ans-inner">We help businesses get real, practical value from GenAI tools like ChatGPT, Claude, and Microsoft Copilot. That means different things for different clients — training teams, building custom tools, delivering market insights, or helping leadership build a clear AI plan. We work across four areas: <strong>Education and Training, Insights and Analytics, Custom Solutions, and Strategy and Advisory.</strong></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span class="faq-qt">Who is Promptly for?</span><span class="faq-ic" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><line x1="6" y1="1" x2="6" y2="11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="1" y1="6" x2="11" y2="6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></button>
+        <div class="faq-ans"><div class="faq-ans-inner">We work with businesses of all sizes. If you've been hearing about GenAI and wondering whether it's actually useful for your business, you're exactly who we work with. You don't need a tech team, a big budget, or any prior experience with AI tools.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span class="faq-qt">What makes Promptly different from other consulting firms?</span><span class="faq-ic" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><line x1="6" y1="1" x2="6" y2="11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="1" y1="6" x2="11" y2="6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></button>
+        <div class="faq-ans"><div class="faq-ans-inner">A few things. We're focused entirely on GenAI. We don't do vague deliverables — you'll know exactly what you're getting before any work starts. And we speak plain English. No jargon, no unnecessarily technical explanations. If we can't explain something clearly, we don't understand it well enough yet.</div></div>
+      </div>
+    </div>
+
+    <div class="faq-cat">
+      <p class="faq-cat-lbl">How Engagements Work</p>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span class="faq-qt">How do I get started?</span><span class="faq-ic" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><line x1="6" y1="1" x2="6" y2="11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="1" y1="6" x2="11" y2="6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></button>
+        <div class="faq-ans"><div class="faq-ans-inner">Book a free discovery call. It's 30 to 45 minutes, there's no pitch and no obligation. We'll spend the time understanding your business, what you've tried so far with GenAI, and where you want to go. At the end we'll give you honest thoughts on where we think we can help. <a href="#contact" data-page="contact">You can request a call here.</a></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span class="faq-qt">What does a typical engagement look like?</span><span class="faq-ic" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><line x1="6" y1="1" x2="6" y2="11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="1" y1="6" x2="11" y2="6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></button>
+        <div class="faq-ans"><div class="faq-ans-inner">Every engagement starts with a clear agreement on what success looks like, what we'll deliver, and when. A <strong>training workshop</strong> might be a single half-day session. A <strong>custom GenAI tool</strong> typically takes two to four weeks. A <strong>strategy engagement</strong> involves working through your goals and delivering a prioritized roadmap. We scope everything upfront.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span class="faq-qt">How much does it cost?</span><span class="faq-ic" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><line x1="6" y1="1" x2="6" y2="11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="1" y1="6" x2="11" y2="6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></button>
+        <div class="faq-ans"><div class="faq-ans-inner">The discovery call is free. After that, cost depends on what you actually need. We don't publish a fixed price list because we scope everything individually. What we can promise is no inflated retainers, no vague contracts, and no pricing surprises. You'll always know exactly what you're paying for before any work begins. <a href="#contact" data-page="contact">Start with the free discovery call.</a></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span class="faq-qt">Do you offer ongoing support after a project wraps?</span><span class="faq-ic" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><line x1="6" y1="1" x2="6" y2="11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="1" y1="6" x2="11" y2="6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></button>
+        <div class="faq-ans"><div class="faq-ans-inner">Yes. GenAI is moving fast and what works today might need updating in six months. We stay available to clients after engagements close — answering questions, refreshing training programs, or adapting tools as your needs change. We're built for ongoing relationships, not one-and-done projects.</div></div>
+      </div>
+    </div>
+
+    <div class="faq-cat">
+      <p class="faq-cat-lbl">GenAI Basics</p>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span class="faq-qt">What is GenAI, in plain English?</span><span class="faq-ic" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><line x1="6" y1="1" x2="6" y2="11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="1" y1="6" x2="11" y2="6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></button>
+        <div class="faq-ans"><div class="faq-ans-inner">GenAI stands for generative AI. It refers to AI tools that can <strong>create things</strong> — write content, answer questions, summarize documents, analyze data, and more. The most well-known examples are ChatGPT, Claude, Microsoft Copilot, and Google Gemini. You interact with them in plain language, the same way you'd talk to a knowledgeable colleague.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span class="faq-qt">Is GenAI actually useful, or is it just hype?</span><span class="faq-ic" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><line x1="6" y1="1" x2="6" y2="11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="1" y1="6" x2="11" y2="6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></button>
+        <div class="faq-ans"><div class="faq-ans-inner">Both, depending on how you use it. Plenty of businesses have wasted money on GenAI projects that went nowhere. But there are also businesses seeing very real gains: faster research, better communications, automated reporting, sharper competitive intelligence. The difference is whether the implementation was designed around real workflows or just bolted on as an experiment. That's exactly what we help with.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span class="faq-qt">Is GenAI safe to use in my business?</span><span class="faq-ic" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><line x1="6" y1="1" x2="6" y2="11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="1" y1="6" x2="11" y2="6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></button>
+        <div class="faq-ans"><div class="faq-ans-inner">Yes, when used thoughtfully. Three things to understand: <strong>Data privacy</strong> — know what information you're sharing and what the tool's data policies are. <strong>Accuracy</strong> — AI can get things wrong, so outputs need review for anything important. <strong>Consistency</strong> — without guidelines, different people will use these tools differently. Promptly helps you set the right guardrails so your team uses GenAI confidently.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span class="faq-qt">Will GenAI replace my employees?</span><span class="faq-ic" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><line x1="6" y1="1" x2="6" y2="11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="1" y1="6" x2="11" y2="6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></button>
+        <div class="faq-ans"><div class="faq-ans-inner">Not in the way most people fear, but it will change what jobs look like. GenAI is best thought of as a tool that makes people faster and more capable — like a calculator didn't replace accountants, it made them better at their jobs. The businesses that will come out ahead are the ones that help their people <strong>use</strong> GenAI well. We help teams become more valuable, not redundant.</div></div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="cta-band">
+    <div class="cta-inner">
+      <span class="lbl" style="text-align:center; display:block; margin-bottom:12px;">Still have questions?</span>
+      <h2 class="cta-h">Just ask us directly.</h2>
+      <p class="cta-sub">No question is too basic. Book a free discovery call or email us at <a href="mailto:info@promptlyconsulting.com" style="color:var(--dim); text-decoration:underline;">info@promptlyconsulting.com</a>.</p>
+      <a href="#contact" data-page="contact" class="btn">Book a Free Discovery Call</a>
+    </div>
+  </div>
+
+</div><!-- /page-faq -->
+
+<!-- ══════════════════════════════════════
+     PAGE: CONTACT
+══════════════════════════════════════ -->
+<div id="page-contact" class="page">
+
+  <main class="contact-wrap">
+    <div class="contact-left">
+      <p class="page-lbl" style="animation:none;opacity:1;">Get in Touch</p>
+      <h1 class="contact-h1">Let's talk.</h1>
+      <p class="contact-sub-txt">No sales pitch, no pressure. Tell us what's going on in your business and we'll come back with honest thoughts on how we can help.</p>
+      <div class="c-methods">
+        <a href="mailto:info@promptlyconsulting.com" class="c-method" aria-label="Email Promptly">
+          <div class="c-method-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="16" rx="2" stroke="#7f63e8" stroke-width="1.5"/><path d="M2 8l10 6 10-6" stroke="#7f63e8" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+          <div><p class="c-method-lbl">Email</p><p class="c-method-val">info@promptlyconsulting.com</p></div>
+        </a>
+      </div>
+      <div class="what-next">
+        <p class="what-next-lbl">What happens next</p>
+        <div class="steps">
+          <div class="step"><div class="step-n">1</div><div class="step-txt"><strong>You send us a message</strong>Tell us what you're working on. There's no wrong way to start.</div></div>
+          <div class="step"><div class="step-n">2</div><div class="step-txt"><strong>We reach back out</strong>A real person from our team will respond with honest thoughts on how we can help.</div></div>
+          <div class="step"><div class="step-n">3</div><div class="step-txt"><strong>We have a free discovery call</strong>30 to 45 minutes. We learn about your business, you learn about us, and we figure out if there's a fit.</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="form-card">
+      <p class="form-card-title">Send us a message</p>
+      <form class="cf" onsubmit="return false;" aria-label="Contact form">
+        <div class="form-row">
+          <div class="f-field"><label class="f-lbl" for="c-name">Name <span>*</span></label><input class="f-input" id="c-name" type="text" name="name" placeholder="Your name" required autocomplete="name" /></div>
+          <div class="f-field"><label class="f-lbl" for="c-email">Email <span>*</span></label><input class="f-input" id="c-email" type="email" name="email" placeholder="your@email.com" required autocomplete="email" /></div>
+        </div>
+        <div class="f-field"><label class="f-lbl" for="c-company">Company</label><input class="f-input" id="c-company" type="text" name="company" placeholder="Your company (optional)" autocomplete="organization" /></div>
+        <div class="f-field">
+          <label class="f-lbl" for="c-interest">What are you looking for? <span>*</span></label>
+          <select class="f-select" id="c-interest" name="interest" required>
+            <option value="" disabled selected>Select one...</option>
+            <option value="discovery">Free Discovery Call</option>
+            <option value="training">GenAI Education &amp; Training</option>
+            <option value="insights">Insights &amp; Analytics</option>
+            <option value="custom">Custom GenAI Solution</option>
+            <option value="strategy">Strategy &amp; Advisory</option>
+            <option value="question">Just a question</option>
+          </select>
+        </div>
+        <div class="f-field"><label class="f-lbl" for="c-msg">What's going on in your business?</label><textarea class="f-textarea" id="c-msg" name="message" placeholder="Tell us what you're working on, what's frustrating you, or what you're trying to figure out..."></textarea></div>
+        <button class="f-submit" type="submit">Send Message</button>
+        <p class="f-note">Free discovery call available for new clients. No cost, no obligation.</p>
+      </form>
+    </div>
+  </main>
+
+</div><!-- /page-contact -->
+
+<!-- ══ SHARED FOOTER ══ -->
+<footer role="contentinfo">
+  <div class="foot-logo">
+    <svg viewBox="0 0 120 120" width="30" height="30" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <circle cx="60" cy="60" r="45" fill="none" stroke="#FFF" stroke-width="5"/>
+      <line x1="44" y1="44" x2="44" y2="80" stroke="#FFF" stroke-width="4" stroke-linecap="round"/>
+      <line x1="44" y1="44" x2="72" y2="44" stroke="#FFF" stroke-width="4" stroke-linecap="round"/>
+      <path d="M72 44 Q84 44 84 56 Q84 68 72 68 L44 68" stroke="#FFF" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <circle cx="44" cy="44" r="4.5" fill="#FFF"/><circle cx="44" cy="68" r="4.5" fill="#FFF"/>
+      <circle cx="44" cy="80" r="4.5" fill="#FFF"/><circle cx="72" cy="44" r="4.5" fill="#FFF"/>
+      <circle cx="84" cy="56" r="4.5" fill="#FFF"/><circle cx="72" cy="68" r="4.5" fill="#FFF"/>
+    </svg>
+    Promptly
+  </div>
+  <p class="foot-tag">Helping businesses get real value from GenAI.</p>
+  <a href="mailto:info@promptlyconsulting.com" style="font-size:.87rem;color:var(--dim);text-decoration:none;transition:color .2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color=''">info@promptlyconsulting.com</a>
+  <nav aria-label="Footer navigation">
+    <ul class="foot-nav" role="list">
+      <li><a href="#home"    data-page="home">Home</a></li>
+      <li><a href="#about"   data-page="about">About</a></li>
+      <li><a href="#intel"   data-page="intel">Intel</a></li>
+      <li><a href="#faq"     data-page="faq">FAQ</a></li>
+      <li><a href="#contact" data-page="contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="foot-socials">
+    <a class="foot-social" href="https://www.instagram.com/promptlyconstulting/" aria-label="Instagram" rel="noopener" target="_blank">ig</a>
+    <a class="foot-social" href="https://www.facebook.com/profile.php?id=61588563722736" aria-label="Facebook" rel="noopener" target="_blank">f</a>
+    <a class="foot-social" href="https://www.linkedin.com/company/promptlyconsulting/" aria-label="LinkedIn" rel="noopener" target="_blank">in</a>
+  </div>
+  <p class="foot-copy">© 2026 by Promptly</p>
+</footer>
+
+
+<script>
+(function() {
+
+// ══ ALL DECLARATIONS FIRST ══
+const runningBars = new Set();
+const pages    = document.querySelectorAll('.page');
+const navLinks = document.querySelectorAll('[data-page]');
+const toggle   = document.getElementById('navToggle');
+const drawer   = document.getElementById('nav-drawer');
+
+// ══ SCROLL REVEAL ══
+document.body.classList.add('js-ready');
+
+function triggerReveals() {
+  const els = document.querySelectorAll('.page.active .reveal');
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 70);
+        obs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.06, rootMargin: '0px 0px -20px 0px' });
+  els.forEach(el => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight) {
+      el.classList.add('visible');
+    } else {
+      obs.observe(el);
+    }
+  });
+}
+
+// ══ BAR CHART ══
+function startBar(canvasId) {
+  if (runningBars.has(canvasId)) return;
+  const canvas = document.getElementById(canvasId);
+  if (!canvas) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  runningBars.add(canvasId);
+  const ctx = canvas.getContext('2d');
+  function resize() {
+    canvas.width  = canvas.offsetWidth  * window.devicePixelRatio;
+    canvas.height = canvas.offsetHeight * window.devicePixelRatio;
+    ctx.scale(window.devicePixelRatio, window.devicePixelRatio);
+  }
+  resize();
+  window.addEventListener('resize', resize);
+  const BAR_W = 3, GAP = 5;
+  const COLS = Math.ceil((canvas.offsetWidth || 800) / (BAR_W + GAP)) + 10;
+  const bars = Array.from({ length: COLS }, () => ({
+    targetH:  Math.random() * 0.7  + 0.05,
+    currentH: Math.random() * 0.3,
+    speed:    0.008 + Math.random() * 0.012,
+    phase:    Math.random() * Math.PI * 2,
+    waveAmp:  0.08  + Math.random() * 0.15,
+  }));
+  let t = 0;
+  function draw() {
+    if (!document.getElementById(canvasId)) { runningBars.delete(canvasId); return; }
+    const w = canvas.offsetWidth, h = canvas.offsetHeight;
+    ctx.clearRect(0, 0, w, h);
+    t += 0.012;
+    bars.forEach((bar, i) => {
+      const wave = Math.sin(t + bar.phase) * bar.waveAmp;
+      bar.currentH += (bar.targetH + wave - bar.currentH) * bar.speed * 2;
+      if (Math.random() < 0.002) bar.targetH = Math.random() * 0.75 + 0.04;
+      const barH = Math.max(4, bar.currentH * h);
+      const x = i * (BAR_W + GAP), y = h - barH;
+      const grad = ctx.createLinearGradient(x, y, x, h);
+      grad.addColorStop(0, 'rgba(180,200,255,0.55)');
+      grad.addColorStop(1, 'rgba(100,140,220,0.08)');
+      ctx.fillStyle = grad;
+      ctx.fillRect(x, y, BAR_W, barH);
+    });
+    requestAnimationFrame(draw);
+  }
+  draw();
+}
+
+// ══ SPA ROUTER ══
+function showPage(id) {
+  pages.forEach(p => p.classList.remove('active'));
+  const target = document.getElementById('page-' + id);
+  if (!target) return;
+  target.classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'instant' });
+  navLinks.forEach(a => a.classList.toggle('active', a.dataset.page === id));
+  triggerReveals();
+  if (id === 'home')  startBar('barChart');
+  if (id === 'about') startBar('aboutBar');
+  if (id === 'faq')   startBar('faqBar');
+}
+
+// ══ NAV CLICK HANDLER ══
+document.addEventListener('click', e => {
+  const link = e.target.closest('[data-page]');
+  if (!link || !link.dataset.page) return;
+  e.preventDefault();
+  const page = link.dataset.page;
+  history.pushState({ page }, '', '#' + page);
+  showPage(page);
+  drawer.classList.remove('open');
+  toggle.classList.remove('open');
+  toggle.setAttribute('aria-expanded', 'false');
+  toggle.setAttribute('aria-label', 'Open navigation menu');
+});
+
+// ══ OFFERING MODALS ══
+function openModal(id) {
+  const backdrop = document.getElementById(id);
+  if (!backdrop) return;
+  backdrop.classList.add('open');
+  document.body.style.overflow = 'hidden';
+  backdrop.querySelector('.o-modal-close').focus();
+}
+function closeModal(backdrop) {
+  backdrop.classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.addEventListener('click', e => {
+  // Open via tile
+  const tile = e.target.closest('.o-card[data-modal]');
+  if (tile) { openModal(tile.dataset.modal); return; }
+  // Close via X button
+  const closeBtn = e.target.closest('.o-modal-close');
+  if (closeBtn) { closeModal(closeBtn.closest('.o-modal-backdrop')); return; }
+  // Close via backdrop click
+  if (e.target.classList.contains('o-modal-backdrop')) { closeModal(e.target); return; }
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    document.querySelectorAll('.o-modal-backdrop.open').forEach(closeModal);
+  }
+});
+// Keyboard: Enter/Space on tiles
+document.addEventListener('keydown', e => {
+  if (e.key === 'Enter' || e.key === ' ') {
+    const tile = e.target.closest('.o-card[data-modal]');
+    if (tile) { e.preventDefault(); openModal(tile.dataset.modal); }
+  }
+});
+
+// ══ BACK/FORWARD ══
+window.addEventListener('popstate', e => {
+  showPage(e.state && e.state.page ? e.state.page : 'home');
+});
+
+// ══ MOBILE HAMBURGER ══
+toggle.addEventListener('click', () => {
+  const isOpen = drawer.classList.toggle('open');
+  toggle.classList.toggle('open', isOpen);
+  toggle.setAttribute('aria-expanded', String(isOpen));
+  toggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+});
+
+// ══ FAQ ACCORDION ══
+document.addEventListener('click', e => {
+  const btn = e.target.closest('.faq-q');
+  if (!btn) return;
+  const item = btn.closest('.faq-item');
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i => {
+    i.classList.remove('open');
+    i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+  });
+  if (!isOpen) {
+    item.classList.add('open');
+    btn.setAttribute('aria-expanded', 'true');
+  }
+});
+
+// ══ INITIAL LOAD ══
+const initialPage = location.hash.replace('#', '') || 'home';
+showPage(initialPage);
+
+})();
+</script>
+<!-- Offering Modals -->
+<div class="o-modal-backdrop" id="modal-training" role="dialog" aria-modal="true" aria-labelledby="modal-training-title">
+  <div class="o-modal">
+    <button class="o-modal-close" aria-label="Close"><svg viewBox="0 0 14 14" fill="none"><path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    <div class="o-modal-icon" aria-hidden="true"><svg viewBox="0 0 26 26" fill="none"><path d="M13 4L2 9.5L13 15L24 9.5L13 4Z" stroke="#7f63e8" stroke-width="1.6" stroke-linejoin="round"/><path d="M6 12.5V18C6 18 8.5 21 13 21C17.5 21 20 18 20 18V12.5" stroke="#7f63e8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><line x1="24" y1="9.5" x2="24" y2="15.5" stroke="#7f63e8" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+    <h3 class="o-modal-title" id="modal-training-title">GenAI Education &amp; Training</h3>
+    <p class="o-modal-tag">Build Skills That Actually Stick</p>
+    <p class="o-modal-desc">Your team walks away knowing exactly which GenAI tools to use and how to use them for their specific jobs. Real skills they'll use on Monday morning.</p>
+    <ul class="o-modal-bullets">
+      <li>Hands-on sessions built around your team's actual work</li>
+      <li>We teach the tools your people will really use</li>
+      <li>Lunch and learns, workshops, or longer programs</li>
+      <li>We follow up to make sure the habits stick</li>
+    </ul>
+    <div class="o-modal-footer"><a href="#contact" data-page="contact" class="btn">Book a Free Discovery Call</a></div>
+  </div>
+</div>
+
+<div class="o-modal-backdrop" id="modal-insights" role="dialog" aria-modal="true" aria-labelledby="modal-insights-title">
+  <div class="o-modal">
+    <button class="o-modal-close" aria-label="Close"><svg viewBox="0 0 14 14" fill="none"><path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    <div class="o-modal-icon" aria-hidden="true"><svg viewBox="0 0 26 26" fill="none"><path d="M3 20L7 14L11 17L15 10L19 13" stroke="#7f63e8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="19.5" cy="8.5" r="3.5" stroke="#7f63e8" stroke-width="1.6"/><line x1="22" y1="11" x2="24" y2="13" stroke="#7f63e8" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+    <h3 class="o-modal-title" id="modal-insights-title">GenAI Insights &amp; Analytics</h3>
+    <p class="o-modal-tag">Know What's Actually Going On</p>
+    <p class="o-modal-desc">Clear answers to the questions that keep you up at night. We use GenAI to dig into your customers, competitors, and market so you can make better calls faster.</p>
+    <ul class="o-modal-bullets">
+      <li>Customer research and review analysis</li>
+      <li>Competitive landscape and market trends</li>
+      <li>Plain-language reports your whole team can act on</li>
+      <li>Ongoing check-ins so you're never caught off guard</li>
+    </ul>
+    <div class="o-modal-footer"><a href="#contact" data-page="contact" class="btn">Book a Free Discovery Call</a></div>
+  </div>
+</div>
+
+<div class="o-modal-backdrop" id="modal-solutions" role="dialog" aria-modal="true" aria-labelledby="modal-solutions-title">
+  <div class="o-modal">
+    <button class="o-modal-close" aria-label="Close"><svg viewBox="0 0 14 14" fill="none"><path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    <div class="o-modal-icon" aria-hidden="true"><svg viewBox="0 0 26 26" fill="none"><path d="M15.5 4.5C13.5 4.5 12 6 12 8C12 8.6 12.2 9.1 12.4 9.6L4.5 17.5C3.9 18.1 3.9 19.1 4.5 19.7L6.3 21.5C6.9 22.1 7.9 22.1 8.5 21.5L16.4 13.6C16.9 13.8 17.4 14 18 14C20 14 21.5 12.5 21.5 10.5C21.5 10 21.4 9.5 21.2 9.1L18.8 11.5L16.5 11L16 8.7L18.4 6.3C17.9 5.2 16.8 4.5 15.5 4.5Z" stroke="#7f63e8" stroke-width="1.5" stroke-linejoin="round"/><circle cx="20.5" cy="5.5" r="1" fill="#7f63e8"/></svg></div>
+    <h3 class="o-modal-title" id="modal-solutions-title">Custom GenAI Solutions</h3>
+    <p class="o-modal-tag">Tools Built for How You Work</p>
+    <p class="o-modal-desc">A GenAI-powered tool, report, or workflow built specifically for your business. Something that fits your process and saves your team real time.</p>
+    <ul class="o-modal-bullets">
+      <li>Custom GenAI tools your team will actually use</li>
+      <li>Automated reports, summaries, and alerts</li>
+      <li>Solutions that connect to the systems you already have</li>
+      <li>Built to grow as your business grows</li>
+    </ul>
+    <div class="o-modal-footer"><a href="#contact" data-page="contact" class="btn">Book a Free Discovery Call</a></div>
+  </div>
+</div>
+
+<div class="o-modal-backdrop" id="modal-strategy" role="dialog" aria-modal="true" aria-labelledby="modal-strategy-title">
+  <div class="o-modal">
+    <button class="o-modal-close" aria-label="Close"><svg viewBox="0 0 14 14" fill="none"><path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    <div class="o-modal-icon" aria-hidden="true"><svg viewBox="0 0 26 26" fill="none"><circle cx="13" cy="13" r="10" stroke="#7f63e8" stroke-width="1.6"/><path d="M16.5 9.5L14 14L9.5 16.5L12 12L16.5 9.5Z" stroke="#7f63e8" stroke-width="1.5" stroke-linejoin="round"/><circle cx="13" cy="13" r="1.5" fill="#7f63e8"/></svg></div>
+    <h3 class="o-modal-title" id="modal-strategy-title">GenAI Strategy &amp; Advisory</h3>
+    <p class="o-modal-tag">A Clear Plan, Not More Confusion</p>
+    <p class="o-modal-desc">A simple, honest roadmap for how GenAI fits into your business and where to start. No buzzwords, no 80-page decks. Just a clear picture of what to do next and why.</p>
+    <ul class="o-modal-bullets">
+      <li>A GenAI plan built around your goals, not ours</li>
+      <li>Help picking the right tools without overspending</li>
+      <li>Guidance on keeping your business and customers protected</li>
+      <li>An ongoing partner as things change and evolve</li>
+    </ul>
+    <div class="o-modal-footer"><a href="#contact" data-page="contact" class="btn">Book a Free Discovery Call</a></div>
+  </div>
+</div>
+
+</body>
+</html>

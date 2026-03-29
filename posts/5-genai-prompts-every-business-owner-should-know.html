@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The 5 GenAI Prompts Every Business Owner Should Know | Promptly Intel</title>
+<meta name="description" content="Most people use ChatGPT like a search engine. The businesses getting real results are doing something different. Here are five prompts you can use starting today." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://www.promptlyconsulting.com/posts/5-genai-prompts-every-business-owner-should-know.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --navy:      #0a0f1e;
+  --navy-mid:  #0d1528;
+  --navy-lt:   #111e38;
+  --purple:    #6c4fe0;
+  --purple-lt: #7f63e8;
+  --white:     #ffffff;
+  --dim:       #c8d4e8;
+  --slate:     #8899bb;
+  --border:    rgba(255,255,255,0.08);
+  --tap:       48px;
+}
+*,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+body {
+  background:var(--navy); color:var(--white);
+  font-family:'Plus Jakarta Sans',sans-serif; font-weight:400;
+  line-height:1.65; overflow-x:hidden;
+}
+/* NAV */
+.nav {
+  position:fixed; top:0; left:0; right:0; z-index:900;
+  height:64px; padding:0 48px;
+  display:flex; align-items:center; justify-content:space-between;
+  background:rgba(10,15,30,0.92);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--border);
+}
+.nav-logo {
+  display:flex; align-items:center; gap:10px;
+  text-decoration:none; color:var(--white);
+  font-weight:700; font-size:1.15rem;
+}
+.nav-back {
+  color:var(--dim); text-decoration:none; font-weight:500; font-size:0.92rem;
+  display:flex; align-items:center; gap:6px; transition:color .2s;
+}
+.nav-back:hover { color:var(--white); }
+/* ARTICLE */
+.article-wrap {
+  max-width:720px; margin:0 auto;
+  padding:120px 24px 80px;
+}
+.article-meta {
+  display:flex; align-items:center; gap:12px; margin-bottom:24px; flex-wrap:wrap;
+}
+.p-tag {
+  font-size:.72rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase;
+  padding:4px 10px; border-radius:999px;
+}
+.p-tag.tips { background:rgba(108,79,224,0.2); color:#a48df4; }
+.p-tag.tools { background:rgba(26,58,110,0.4); color:#7faee8; }
+.p-tag.trends { background:rgba(255,255,255,0.07); color:var(--slate); }
+.p-date { font-size:.85rem; color:var(--slate); }
+.article-title {
+  font-weight:800; font-size:clamp(1.8rem,4vw,2.8rem);
+  letter-spacing:-.025em; line-height:1.1; margin-bottom:20px;
+}
+.article-lede {
+  font-size:1.1rem; color:var(--dim); line-height:1.7; margin-bottom:48px;
+  padding-bottom:32px; border-bottom:1px solid var(--border);
+}
+.article-body h2 {
+  font-weight:700; font-size:1.3rem; margin:40px 0 12px; letter-spacing:-.015em;
+}
+.article-body p { color:var(--dim); line-height:1.75; margin-bottom:20px; }
+.article-body strong { color:var(--white); font-weight:600; }
+.prompt-block {
+  background:var(--navy-lt); border:1px solid var(--border);
+  border-left:3px solid var(--purple); border-radius:8px;
+  padding:20px 24px; margin:24px 0;
+}
+.prompt-block p { margin:0; color:var(--dim); font-style:italic; line-height:1.6; }
+.prompt-label {
+  font-size:.72rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase;
+  color:var(--purple-lt); margin-bottom:8px; display:block;
+}
+/* CTA */
+.article-cta {
+  margin-top:64px; padding:40px; background:var(--navy-lt);
+  border:1px solid var(--border); border-radius:12px; text-align:center;
+}
+.article-cta h3 { font-weight:700; font-size:1.3rem; margin-bottom:10px; }
+.article-cta p { color:var(--dim); margin-bottom:24px; }
+.btn {
+  display:inline-flex; align-items:center;
+  background:var(--purple); color:var(--white);
+  padding:13px 32px; border-radius:999px;
+  font-weight:700; font-size:.95rem; text-decoration:none;
+  min-height:var(--tap); transition:background .2s, transform .2s;
+}
+.btn:hover { background:var(--purple-lt); transform:translateY(-2px); }
+footer {
+  background:var(--navy-mid); border-top:1px solid var(--border);
+  padding:40px 24px; text-align:center;
+}
+footer a { color:var(--dim); text-decoration:none; font-size:.87rem; }
+footer a:hover { color:var(--white); }
+@media(max-width:600px) {
+  .nav { padding:0 20px; }
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main navigation">
+  <a href="/" class="nav-logo">
+    <svg viewBox="0 0 120 120" width="24" height="24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <circle cx="60" cy="60" r="52" fill="none" stroke="#FFF" stroke-width="4"/>
+      <line x1="44" y1="44" x2="44" y2="80" stroke="#FFF" stroke-width="4" stroke-linecap="round"/>
+      <line x1="44" y1="44" x2="72" y2="44" stroke="#FFF" stroke-width="4" stroke-linecap="round"/>
+      <path d="M72 44 Q84 44 84 56 Q84 68 72 68 L44 68" stroke="#FFF" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </svg>
+    Promptly
+  </a>
+  <a href="/#intel" class="nav-back">
+    ← Back to Intel
+  </a>
+</nav>
+
+<article class="article-wrap">
+  <div class="article-meta">
+    <span class="p-tag tips">Tips &amp; How-Tos</span>
+    <span class="p-date">Mar 10, 2026</span>
+  </div>
+
+  <h1 class="article-title">The 5 GenAI Prompts Every Business Owner Should Know</h1>
+
+  <p class="article-lede">Most people use ChatGPT like a search engine. They type in a question, get an answer, and move on. The businesses getting real results are doing something different — they're having a conversation with the tool, giving it context, and asking it to do actual work. These five prompts are a starting point. Use them as-is or adjust them for your situation.</p>
+
+  <div class="article-body">
+
+    <h2>1. The Competitor Snapshot</h2>
+    <p>If you want to understand what a competitor is doing — their positioning, their messaging, their weaknesses — most people just Google them. A better approach is to ask a GenAI tool to synthesize what's publicly known and structure it for you.</p>
+    <div class="prompt-block">
+      <span class="prompt-label">Try this prompt</span>
+      <p>"You are a business analyst. Summarize what you know about [Competitor Name] — their target customers, key messages, pricing approach, and any apparent weaknesses. Then tell me what gaps they seem to leave open for a competitor."</p>
+    </div>
+    <p>This works because you're giving the tool a role, a structure, and a goal — not just a question. You'll get a usable starting point in about 30 seconds instead of spending an hour on their website.</p>
+
+    <h2>2. The Email That's Hard to Write</h2>
+    <p>Difficult emails — asking for something, following up on something awkward, or declining a request professionally — take a surprising amount of mental energy. GenAI handles the first draft so you can focus on getting the tone right.</p>
+    <div class="prompt-block">
+      <span class="prompt-label">Try this prompt</span>
+      <p>"Write a professional email that [describe the situation clearly]. My tone should be [direct / warm / apologetic / firm]. Keep it under 150 words. I'll review and adjust before sending."</p>
+    </div>
+    <p>The key detail is "I'll review and adjust before sending." It reminds you to treat the output as a draft, not a finished product. GenAI is fast — you are the judgment layer.</p>
+
+    <h2>3. The Meeting Prep Brief</h2>
+    <p>Walking into a sales call, a partnership discussion, or an investor meeting with a one-page brief on the other party takes 20 minutes if you do it yourself. Or three minutes with the right prompt.</p>
+    <div class="prompt-block">
+      <span class="prompt-label">Try this prompt</span>
+      <p>"I have a meeting with [person or company] on [topic]. Give me a one-page brief covering: who they are, what they care about, likely questions they'll have for me, and three things I should try to learn in the meeting."</p>
+    </div>
+    <p>This is the kind of prep work most people skip because it takes too long. With GenAI, there's no excuse not to show up ready.</p>
+
+    <h2>4. The Customer Review Digest</h2>
+    <p>If your business collects customer reviews — on Google, Yelp, or anywhere else — pasting a batch into a GenAI tool and asking for a structured summary is one of the fastest ways to get useful feedback you'd otherwise have to read line by line.</p>
+    <div class="prompt-block">
+      <span class="prompt-label">Try this prompt</span>
+      <p>"Here are [X] customer reviews from [platform]. Summarize the top three things customers consistently praise, the top three things they complain about, and any patterns I might be missing. Be specific — use examples from the text."</p>
+    </div>
+    <p>You can do this monthly and start to see trends. It's basic voice-of-customer research that used to require a dedicated analyst.</p>
+
+    <h2>5. The "Explain It Simply" Prompt</h2>
+    <p>One of the most underrated uses of GenAI for business owners is getting plain-English explanations of things you don't fully understand — tax regulations, contract language, industry jargon, or a concept a vendor is throwing at you.</p>
+    <div class="prompt-block">
+      <span class="prompt-label">Try this prompt</span>
+      <p>"Explain [concept or term] in plain English. Assume I run a small business and have no background in [law / finance / technology / whatever the domain is]. Give me a practical example of how this affects businesses like mine."</p>
+    </div>
+    <p>This one prompt will save you hours of confused Googling. You still need to verify important details with the right professional — but now you'll arrive at that conversation with context instead of confusion.</p>
+
+    <h2>The Common Thread</h2>
+    <p>Every one of these prompts shares a structure: <strong>give the tool context, give it a role or goal, and specify what a useful output looks like.</strong> The more specific you are, the more useful the output. Vague prompts get vague answers.</p>
+    <p>If these prompts helped, the next step is building them into your actual workflows — so they're not something you have to think about, they're just how things get done. That's what we help businesses do.</p>
+
+  </div>
+
+  <div class="article-cta">
+    <h3>Ready to put GenAI to work for your business?</h3>
+    <p>Book a free 30-minute discovery call. No pitch, no pressure — just an honest conversation about where this fits for you.</p>
+    <a href="/#contact" class="btn">Book a Free Discovery Call</a>
+  </div>
+</article>
+
+<footer>
+  <a href="/">← Back to Promptly</a>
+  <p style="margin-top:16px; color:var(--slate); font-size:.82rem;">© 2026 Promptly</p>
+</footer>
+
+</body>
+</html>
