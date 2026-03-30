@@ -634,7 +634,8 @@ footer {
   .page-hero, .intel-hero { padding:96px 20px 48px; }
   .contact-wrap { padding:96px 20px 72px; }
 
-  .hero { padding-top:96px; }
+  .hero { padding-top:96px; padding-left:20px; padding-right:20px; }
+  .hero-h1 { font-size:clamp(2rem,9vw,2.8rem); }
   .hero-icon { width:80px; height:80px; }
   .hero-icon svg { width:80px; height:80px; }
   .bar-wrap { height:140px; }
@@ -652,9 +653,22 @@ footer {
   .posts-wrap { padding:48px 20px 72px; }
   .promise, .cta-band { padding:60px 20px; }
   .nl-form { flex-direction:column; }
+  .nl-input { width:100%; }
   footer { padding:40px 20px; }
+  .foot-nav { flex-wrap:wrap; gap:12px; justify-content:center; }
   .intel-h1 { font-size:2.4rem; }
   .intel-tagline { display:none; }
+  .promo { padding:24px 20px; }
+  .promo h2 { font-size:1rem; }
+  .n-stat { font-size:2.8rem; }
+  .mission { padding:60px 20px; }
+  .mission-inner { padding:40px 24px; }
+  .newsletter { padding:48px 20px; }
+  .newsletter-inner { padding:32px 20px; }
+  .post-card { padding:24px 20px; }
+  .faq-q { padding:16px 0; font-size:.95rem; }
+  .c-method { padding:14px 16px; }
+  .steps { gap:16px; }
 }
 @media (min-width:769px) and (max-width:1024px) {
   .nav { padding:0 32px; }
@@ -713,6 +727,7 @@ footer {
     <li><a href="#intel"   data-page="intel">Intel</a></li>
     <li><a href="#faq"     data-page="faq">FAQ</a></li>
     <li><a href="#contact" data-page="contact">Contact</a></li>
+    <li><a href="/voc/" style="background:var(--purple);color:var(--white);padding:8px 18px;border-radius:999px;font-weight:700;font-size:.85rem;">Voice of Customer ↗</a></li>
   </ul>
   <button class="nav-toggle" id="navToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-drawer">
     <span></span><span></span><span></span>
@@ -724,6 +739,7 @@ footer {
   <a href="#intel"   data-page="intel">Intel</a>
   <a href="#faq"     data-page="faq">FAQ</a>
   <a href="#contact" data-page="contact">Contact</a>
+  <a href="/voc/" style="color:var(--purple-lt);font-weight:700;">Voice of Customer ↗</a>
 </nav>
 
 <!-- ══════════════════════════════════════
